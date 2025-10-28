@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour apprev="20995" appversion="7.1.9" hassounds="0" start="node1">
+  <panorama id="node1">
+    <input levelbias="0.400" width="2976" levelbiashidpi="1.000" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2976" levelingpitch="0" overlap="1">
+      <level preload="0" width="2976" predecode="0" height="2976"/>
+      <level preload="0" width="1488" predecode="0" height="1488"/>
+      <level preload="0" width="744" predecode="0" height="744"/>
+      <level preload="1" width="372" predecode="1" height="372"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start pan="2.48918" tilt="-1.79871" fov="127.32" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovfisheye="360" pan="360" tilt="90" fovstereographic="330" scaletofit="1" fov="140"/>
+    </view>
+    <userdata info="" altitude="196.90" description="" source="" datetime="04.07.2025 19:46" nodeid="node1" author="" copyright="" tags="Export" comment="" customnodeid="" title="Kingstore_nn вход" latitude="56.286461" longitude="43.979851" heading="0"/>
+    <hotspots wordwrap="1" smoothmovement="0" width="180" height="20">
+      <label textcolor="0x000000" background="1" border="1" wordwrap="1" width="180" backgroundalpha="1" backgroundcolor="0xffffff" enabled="1" borderalpha="1" bordercolor="0x000000" height="20" textalpha="1" borderradius="1"/>
+      <polystyle mode="0" borderalpha="1" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" backgroundcolor="0x0000ff"/>
+      <hotspot skinid="ht_node" id="Point01" url="{node4}" description="" pan="-355.17" tilt="-0.23" title="Kingstore_nn вход" target=""/>
+      <hotspot skinid="ht_node" id="Point02" url="{node2}" description="" pan="-12.44" tilt="0.16" title="Kingstore_nn витрина" target=""/>
+      <hotspot skinid="ht_node" id="Point03" url="{node3}" description="" pan="-339.17" tilt="1.27" title="Kingstore_nn витрина 2" target=""/>
+    </hotspots>
+    <media/>
+    <transition delay="none" softedge="0" zoomafteroutfov="40" zoomfov="40" enabled="1" zoomin="0" type="crossdissolve" blendcolor="0x000000" zoomafterinfov="140" blendtime="1" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
+    <autorotate delay="5.00" noderandom="1" speed="0.000" horizonfromdefview="0" nodefilter="" useanimation="0" enabled="1" startloaded="0" returntohorizon="0.000" nodedelay="0.00"/>
+    <animation clipsrandom="0" useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboardzoom="0" invertwheel="0" contextvr="1" simulatemass="1" lockedmouse="0" dblclickfullscreen="0" hideabout="0" contextprojections="0" lockedwheel="0" rubberband="0" invertcontrol="1" sensitivity="8" speedwheel="1" zoomcentercursor="1" lockedkeyboard="0" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node2">
+    <input levelbias="0.400" width="2976" levelbiashidpi="1.000" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2976" levelingpitch="0" overlap="1">
+      <level preload="0" width="2976" predecode="0" height="2976"/>
+      <level preload="0" width="1488" predecode="0" height="1488"/>
+      <level preload="0" width="744" predecode="0" height="744"/>
+      <level preload="1" width="372" predecode="1" height="372"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start pan="3.08138" tilt="-1.9025" fov="100" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovfisheye="360" pan="360" tilt="90" fovstereographic="330" scaletofit="1" fov="140"/>
+    </view>
+    <userdata info="" altitude="196.90" description="" source="" datetime="04.07.2025 19:48" nodeid="node2" author="" copyright="" tags="Export" comment="" customnodeid="" title="Kingstore_nn витрина" latitude="56.286461" longitude="43.979851" heading="0"/>
+    <hotspots wordwrap="1" smoothmovement="0" width="180" height="20">
+      <label textcolor="0x000000" background="1" border="1" wordwrap="1" width="180" backgroundalpha="1" backgroundcolor="0xffffff" enabled="1" borderalpha="1" bordercolor="0x000000" height="20" textalpha="1" borderradius="1"/>
+      <polystyle mode="0" borderalpha="1" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" backgroundcolor="0x0000ff"/>
+      <hotspot skinid="ht_node" id="Point01" url="{node4}" description="" pan="-165.09" tilt="-27.63" title="Kingstore_nn стол" target=""/>
+      <hotspot skinid="ht_node" id="Point02" url="{node3}" description="" pan="-174.18" tilt="-3.79" title="Kingstore_nn витрина 2" target=""/>
+      <hotspot skinid="ht_node" id="Point03" url="{node1}" description="" pan="-87.86" tilt="-0.47" title="Kingstore_nn вход" target=""/>
+    </hotspots>
+    <media/>
+    <transition delay="none" softedge="0" zoomafteroutfov="40" zoomfov="40" enabled="1" zoomin="0" type="crossdissolve" blendcolor="0x000000" zoomafterinfov="140" blendtime="1" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
+    <autorotate delay="5.00" noderandom="1" speed="0.000" horizonfromdefview="0" nodefilter="" useanimation="0" enabled="1" startloaded="0" returntohorizon="0.000" nodedelay="0.00"/>
+    <animation clipsrandom="0" useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboardzoom="0" invertwheel="0" contextvr="1" simulatemass="1" lockedmouse="0" dblclickfullscreen="0" hideabout="0" contextprojections="0" lockedwheel="0" rubberband="0" invertcontrol="1" sensitivity="8" speedwheel="1" zoomcentercursor="1" lockedkeyboard="0" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node3">
+    <input levelbias="0.400" width="2976" levelbiashidpi="1.000" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2976" levelingpitch="0" overlap="1">
+      <level preload="0" width="2976" predecode="0" height="2976"/>
+      <level preload="0" width="1488" predecode="0" height="1488"/>
+      <level preload="0" width="744" predecode="0" height="744"/>
+      <level preload="1" width="372" predecode="1" height="372"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start pan="0" tilt="0" fov="100" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovfisheye="360" pan="360" tilt="90" fovstereographic="330" scaletofit="1" fov="140"/>
+    </view>
+    <userdata info="" altitude="196.90" description="" source="" datetime="04.07.2025 19:49" nodeid="node3" author="" copyright="" tags="Export" comment="" customnodeid="" title="Kingstore_nn витрина 2" latitude="56.286461" longitude="43.979851" heading="0"/>
+    <hotspots wordwrap="1" smoothmovement="0" width="180" height="20">
+      <label textcolor="0x000000" background="1" border="1" wordwrap="1" width="180" backgroundalpha="1" backgroundcolor="0xffffff" enabled="1" borderalpha="1" bordercolor="0x000000" height="20" textalpha="1" borderradius="1"/>
+      <polystyle mode="0" borderalpha="1" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" backgroundcolor="0x0000ff"/>
+      <hotspot skinid="ht_node" id="Point01" url="{node4}" description="" pan="-357.4" tilt="-33.55" title="Kingstore_nn стол" target=""/>
+      <hotspot skinid="ht_node" id="Point02" url="{node2}" description="" pan="-10.3" tilt="-13.94" title="Kingstore_nn витрина" target=""/>
+      <hotspot skinid="ht_node" id="Point03" url="{node1}" description="" pan="-62.78" tilt="-2.71" title="Kingstore_nn вход" target=""/>
+    </hotspots>
+    <media/>
+    <transition delay="none" softedge="0" zoomafteroutfov="40" zoomfov="40" enabled="1" zoomin="0" type="crossdissolve" blendcolor="0x000000" zoomafterinfov="140" blendtime="1" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
+    <autorotate delay="5.00" noderandom="1" speed="0.000" horizonfromdefview="0" nodefilter="" useanimation="0" enabled="1" startloaded="0" returntohorizon="0.000" nodedelay="0.00"/>
+    <animation clipsrandom="0" useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboardzoom="0" invertwheel="0" contextvr="1" simulatemass="1" lockedmouse="0" dblclickfullscreen="0" hideabout="0" contextprojections="0" lockedwheel="0" rubberband="0" invertcontrol="1" sensitivity="8" speedwheel="1" zoomcentercursor="1" lockedkeyboard="0" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node4">
+    <input levelbias="0.400" width="2976" levelbiashidpi="1.000" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg" height="2976" levelingpitch="0" overlap="1">
+      <level preload="0" width="2976" predecode="0" height="2976"/>
+      <level preload="0" width="1488" predecode="0" height="1488"/>
+      <level preload="0" width="744" predecode="0" height="744"/>
+      <level preload="1" width="372" predecode="1" height="372"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start pan="91.6467" tilt="13.0329" fov="117.846" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovfisheye="360" pan="360" tilt="90" fovstereographic="330" scaletofit="1" fov="140"/>
+    </view>
+    <userdata info="" altitude="196.90" description="" source="" datetime="04.07.2025 19:50" nodeid="node4" author="" copyright="" tags="Export" comment="" customnodeid="" title="Kingstore_nn стол" latitude="56.286461" longitude="43.979851" heading="0"/>
+    <hotspots wordwrap="1" smoothmovement="0" width="180" height="20">
+      <label textcolor="0x000000" background="1" border="1" wordwrap="1" width="180" backgroundalpha="1" backgroundcolor="0xffffff" enabled="1" borderalpha="1" bordercolor="0x000000" height="20" textalpha="1" borderradius="1"/>
+      <polystyle mode="0" borderalpha="1" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" backgroundcolor="0x0000ff"/>
+      <hotspot skinid="ht_node" id="Point01" url="{node2}" description="" pan="-7.75" tilt="10.05" title="Kingstore_nn витрина" target=""/>
+      <hotspot skinid="ht_node" id="Point02" url="{node3}" description="" pan="-171.9" tilt="8.02" title="Kingstore_nn витрина 2" target=""/>
+      <hotspot skinid="ht_node" id="Point03" url="{node1}" description="" pan="-78.19" tilt="11.09" title="Kingstore_nn вход" target=""/>
+    </hotspots>
+    <media/>
+    <transition delay="none" softedge="0" zoomafteroutfov="40" zoomfov="40" enabled="1" zoomin="0" type="crossdissolve" blendcolor="0x000000" zoomafterinfov="140" blendtime="1" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
+    <autorotate delay="5.00" noderandom="1" speed="0.000" horizonfromdefview="0" nodefilter="" useanimation="0" enabled="1" startloaded="0" returntohorizon="0.000" nodedelay="0.00"/>
+    <animation clipsrandom="0" useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboardzoom="0" invertwheel="0" contextvr="1" simulatemass="1" lockedmouse="0" dblclickfullscreen="0" hideabout="0" contextprojections="0" lockedwheel="0" rubberband="0" invertcontrol="1" sensitivity="8" speedwheel="1" zoomcentercursor="1" lockedkeyboard="0" contextfullscreen="1"/>
+  </panorama>
+  <masternode>
+    <userdata author="" copyright="" tags="" description="" comment="" title=""/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+</tour>
